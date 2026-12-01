@@ -1,5 +1,8 @@
 # Livepeer Swift Library
 
+> [!WARNING]
+> **Deprecated.** This SDK was built for Livepeer Studio, which has closed. See the [transition post](https://livepeer.org/blog/frameworks-livepeer-studio-transition).
+
 The Livepeer Swift library provides convenient access to the Livepeer Studio API from applications built for iOS using Swift library.
 
 ## Documentation
